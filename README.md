@@ -1,25 +1,27 @@
 # SimCity Jr. English translation
 
-An English fan translation of **SimCity Jr.** for the Super Famicom. Beta 3 translates the town editor, construction menus, resident profiles, TV reports, scenarios, mini-games and more.
+An English fan translation of **SimCity Jr.** for the Super Famicom. Beta 4 translates the town editor, construction menus, resident profiles, TV reports, scenarios, mini-games and more.
 
-**[Download Beta 3 (ZIP)](https://github.com/Mike790/SimCity-Jr.-English/raw/refs/heads/main/SimCity-Jr-English-Beta3.zip)** The ZIP includes a BPS patch and instructions. Supply your own copy of the Japanese game.
+**[Download Beta 4 (ZIP)](https://github.com/Mike790/SimCity-Jr.-English/raw/refs/heads/main/SimCity-Jr-English-Beta4.zip)** The ZIP includes a BPS patch and instructions. Supply your own copy of the Japanese game.
 
 ## Apply the patch
 
 1. Extract the ZIP and open a BPS-compatible patcher.
-2. Select your unmodified, headerless `SimCity Jr. (Japan).sfc` and `SimCity-Jr-English-Beta3.bps`.
+2. Select your unmodified, headerless `SimCity Jr. (Japan).sfc` and `SimCity-Jr-English-Beta4.bps`.
 3. Save the result as a new SFC file. Always patch the original Japanese game, even when upgrading.
 
 | File | Size | CRC32 |
 | --- | ---: | --- |
 | Japanese original | 2,097,152 bytes | `03503A0B` |
-| English Beta 3 | 2,097,152 bytes | `F332C7BB` |
+| English Beta 4 | 2,097,152 bytes | `7D092D1F` |
 
-## What's new in Beta 3
+## What's new in Beta 4
 
-- Fixed the unlocked Game Master title, Free Throws counter and record notices in all four mini-games.
-- Translated Sound Test labels and a background sign.
-- Clarified scenario goals and kept both award requirements visible.
+- Fixed scrambled letters in 48 building notes, including City Hall and Police.
+- Adjusted how the game draws longer lines in scenario briefings, awards, resident messages and news reports. The English wording is unchanged.
+- Checked all 284 building notes and 71 titles in Snes9x. Both reported fixes were also verified in bsnes.
+
+[Previous release (Beta 3)](https://github.com/Mike790/SimCity-Jr.-English/releases/tag/beta-3)
 
 ## Compatibility
 
